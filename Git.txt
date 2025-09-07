@@ -1,0 +1,8 @@
+添加到暂存区：      git add file
+提交修改：          git commit -m "discription"
+查看修改日志：      git log
+查看状态            git status
+回退到上一个版本    git reset --hard HEAD^
+撤销工作区的修改    git checkout -- file    （把文件在工作区的修改全部撤销）
+撤销暂存区的修改：  git reset HEAD file
+丢弃工作区的修改：  git checkout -- file
